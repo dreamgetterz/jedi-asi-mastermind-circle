@@ -21,4 +21,4 @@
 
 - [ ] Read the current board and latest task notes.
 - [ ] Compare planned files with active claims.
-- [ ] Resolve any collision with the manager AI before editing.
+- [ ] Resolve any collision with the lead AI before editing.

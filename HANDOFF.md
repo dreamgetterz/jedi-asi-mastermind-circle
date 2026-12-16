@@ -17,6 +17,6 @@ Move a single card between headings. Keep its ID throughout.
 - Source and revision —
 - Acceptance checks —
 - Evidence and notes —
-- Review verdict and manager verdict —
+- Review verdict and lead verdict —
 - Blockers and next owner —
 - Human decision and date —
