@@ -4,7 +4,7 @@
 
 # Jedi ASI Mastermind Circle
 
-Created by Troy Davis · Jedi ASI Agency
+Created by Troy J Davis, from Jedi Labs, Jedi ASI Agency
 
 > **Ever find yourself wanting a second opinion — copy-pasting back and forth between ChatGPT and Claude (or vice versa), wasting your time trying to see who comes up with the best ideas to get the best outcome?**
 
@@ -72,4 +72,4 @@ Full playbook, prompts and templates: the $49 kit and $79 bundle are at https://
 
 ---
 
-Created by Troy Davis · Jedi ASI Agency · Licensed under the [MIT License](LICENSE).
+Created by Troy J Davis, from Jedi Labs, Jedi ASI Agency · Licensed under the [MIT License](LICENSE).
