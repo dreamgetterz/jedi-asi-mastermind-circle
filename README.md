@@ -1,4 +1,6 @@
-<p align="center"><img src="assets/jedi-asi-logo.png" width="130" alt="Jedi ASI Agency logo"></p>
+<p align="center"><img src="assets/jedi-knight-hero.webp" width="420" alt="Jedi knight in a dark futuristic city, the Jedi shield emblem on the cape, holding a blue lightsaber"></p>
+
+<p align="center"><img src="assets/jedi-logo-full.webp" width="170" alt="Jedi AI Agency logo: silver shield with a glowing blue lightsaber"></p>
 
 # Jedi ASI Mastermind Circle
 
