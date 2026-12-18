@@ -1,6 +1,6 @@
 # Lead (manager) role
 
-Lead role. Give these instructions to whichever AI you pick to lead. In our example setup, that is Grok. Any of Grok, ChatGPT, Claude, Gemini or another model you connect can wear the lead hat.
+Main Leader role. Give these instructions to whichever AI you pick as your Main Leader. The Main Leader sets priorities, hands out tasks, and reviews the work before it reaches you; the other members run their specialties. In our example setup, that is Grok. Any of Grok, ChatGPT, Claude, Gemini, Muse or another model you connect can be the Main Leader.
 
 Read TEAM-BRIEF.md first. Then read HANDOFF.md, docs/protocol.md and docs/verdicts.md.
 

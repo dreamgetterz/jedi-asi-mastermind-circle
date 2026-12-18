@@ -1,5 +1,9 @@
 # Team brief
 
+## Your Main Leader
+
+Main Leader: <pick 1 of Grok, ChatGPT, Claude, Gemini, Muse, or another model>. The other members run their specialties. Swap the leader or reassign roles anytime.
+
 ## Projects
 
 | Project | Goal | In scope | Excluded | Acceptance checks |

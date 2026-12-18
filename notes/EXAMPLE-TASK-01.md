@@ -2,7 +2,7 @@
 
 All events, source material and filenames below are invented for practice.
 
-This is one example setup: Grok leads, Gemini researches, ChatGPT builds and Claude reviews. You decide what each AI does, so your split can be different.
+This is one example setup: Grok is the Main Leader, Gemini researches, ChatGPT builds and Claude reviews. You decide what each AI does, so your split can be different.
 
 1. **OPEN · DIRECT** — Grok (lead) asks Gemini (researcher) to identify the button in a mock video, then requests one help sentence in `help.md`. Preserve the exact button label. No other draft files may change.
 2. **CLAIMED · Gemini (researcher)** — The mock clip at 00:08 shows “Save draft”. Gemini records the observation and returns the card to OPEN for ChatGPT.
